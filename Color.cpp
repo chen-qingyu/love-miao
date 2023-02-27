@@ -36,11 +36,7 @@ void Color(string input)
     }
     else if (input == "white")
     {
-        cout << "White is you." << endl;
-    }
-    else if (input == "love")
-    {
-        cout << "I want you, and I love you." << endl;
+        cout << "White is cold and always yearning burdened by a royal test." << endl;
     }
     else
     {
